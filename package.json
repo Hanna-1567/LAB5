@@ -1,0 +1,15 @@
+{
+  "name": "gha-ci-cd-demo",
+  "version": "1.0.0",
+  "description": "Simple project for GitHub Actions CI/CD demo.",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha --reporter spec test/app.test.js",
+    "build": "echo 'Simulating production build...' && mkdir -p dist && echo 'Built successfully.' > dist/info.txt",
+    "start": "node index.js"
+  },
+  "devDependencies": {
+    "chai": "^4.3.10",
+    "mocha": "^10.2.0"
+  }
+}
